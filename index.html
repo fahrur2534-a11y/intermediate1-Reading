@@ -1,128 +1,451 @@
-
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>About My Family - Writing Exercise</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<style>
-body{
-    font-family: Arial, sans-serif;
-    max-width: 900px;
-    margin: auto;
-    padding: 20px;
-    background:#f4f6f9;
-}
+  <title>Reading Task - Social Media</title>
 
-.container{
-    background:white;
-    padding:25px;
-    border-radius:10px;
-    box-shadow:0 0 10px rgba(0,0,0,.1);
-}
+  <style>
 
-h1,h2{
-    color:#2c3e50;
-}
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
 
-textarea{
-    width:100%;
-    min-height:120px;
-    padding:10px;
-    margin-top:10px;
-}
+    body{
+      font-family:Arial, sans-serif;
+      background:#f4f7fb;
+      color:#333;
+      padding:20px;
+      line-height:1.7;
+    }
 
-input{
-    padding:8px;
-    margin:5px;
-}
+    .container{
+      max-width:1100px;
+      margin:auto;
+      background:#ffffff;
+      padding:35px;
+      border-radius:12px;
+      box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    }
 
-button{
-    background:#3498db;
-    color:white;
-    border:none;
-    padding:12px 20px;
-    border-radius:5px;
-    cursor:pointer;
-}
+    h1{
+      text-align:center;
+      color:#2c3e50;
+      margin-bottom:10px;
+    }
 
-button:hover{
-    background:#2980b9;
-}
+    h2{
+      color:#34495e;
+      margin-top:35px;
+      margin-bottom:20px;
+      border-bottom:2px solid #ddd;
+      padding-bottom:10px;
+    }
 
-.correct{
-    color:green;
-    font-weight:bold;
-}
+    .instruction-box{
+      background:#eef6ff;
+      border-left:5px solid #3498db;
+      padding:18px;
+      border-radius:8px;
+      margin-bottom:25px;
+    }
 
-.wrong{
-    color:red;
-    font-weight:bold;
-}
-</style>
+    .reading-text{
+      background:#fafafa;
+      padding:25px;
+      border-radius:10px;
+      margin-bottom:35px;
+      text-align:justify;
+    }
+
+    .question{
+      background:#fafafa;
+      padding:18px;
+      border-radius:8px;
+      margin-bottom:18px;
+    }
+
+    .question p{
+      font-weight:bold;
+      margin-bottom:10px;
+    }
+
+    label{
+      display:block;
+      margin:8px 0;
+      cursor:pointer;
+    }
+
+    input[type="radio"]{
+      margin-right:8px;
+    }
+
+    button{
+      width:100%;
+      padding:15px;
+      background:#3498db;
+      color:white;
+      border:none;
+      border-radius:8px;
+      font-size:16px;
+      cursor:pointer;
+      margin-top:25px;
+    }
+
+    button:hover{
+      background:#2980b9;
+    }
+
+    .result{
+      margin-top:25px;
+      text-align:center;
+      font-size:22px;
+      font-weight:bold;
+    }
+
+    .correct{
+      color:green;
+    }
+
+    .wrong{
+      color:red;
+    }
+
+    .answer-key{
+      margin-top:40px;
+      background:#f9f9f9;
+      padding:25px;
+      border-radius:10px;
+    }
+
+    .answer-key h3{
+      margin-bottom:15px;
+      color:#2c3e50;
+    }
+
+    .answer-key ol{
+      margin-left:20px;
+    }
+
+    .answer-key li{
+      margin-bottom:8px;
+    }
+
+    @media(max-width:768px){
+
+      .container{
+        padding:20px;
+      }
+
+      h1{
+        font-size:26px;
+      }
+
+    }
+
+  </style>
 </head>
+
 <body>
 
-<div class="container">
+  <div class="container">
 
-<hr>
+    <h1>READING TASK – SOCIAL MEDIA</h1>
 
-<h2>Part A: Fill in the blanks</h2>
+    <div class="instruction-box">
 
-<p>1. Kelly lives in
-<input id="q1"></p>
+      <strong>Instruction:</strong><br>
+      Read the text carefully and answer the questions below.
 
-<p>2. Kelly's mother's name is
-<input id="q2"></p>
+    </div>
 
-<p>3. Kelly's father works in a
-<input id="q3"></p>
+    <div class="reading-text">
 
-<p>4. Kelly's sister loves listening to
-<input id="q4"></p>
+      <h2>Text</h2>
 
-<p>5. Brandy is a pet
-<input id="q5"></p>
+      <p>
+        Social media has become an important part of teenagers’ daily lives.
+        Many students use social media platforms such as Instagram, TikTok,
+        WhatsApp, and YouTube every day. They use these applications to
+        communicate with friends, share photos and videos, and get information
+        about many topics.
+      </p>
 
-<button onclick="checkAnswers()">Check Answers</button>
+      <br>
 
-<p id="result"></p>
+      <p>
+        For students, social media can give several advantages. First, it helps
+        them communicate easily with classmates and teachers. Students can discuss
+        homework, share school information, and learn together online. Second,
+        social media provides educational content. Many students watch learning
+        videos on YouTube or search for information on the internet to help them study.
+      </p>
 
-<hr>
+      <br>
 
-<h2>Part B: Write About Your Family</h2>
+      <p>
+        However, social media also has negative effects. Some teenagers spend too
+        much time online and become less focused on their studies. They may also
+        sleep late because they use their phones at night. In addition, social
+        media can sometimes cause cyberbullying and misunderstandings between users.
+      </p>
 
-<p>Write 5–8 sentences about your family.</p>
+      <br>
 
-<textarea placeholder="My name is..."></textarea>
+      <p>
+        To use social media wisely, students should manage their time properly.
+        They need to balance study time, family activities, rest, and online
+        activities. Social media can be useful if teenagers use it in a positive
+        and responsible way.
+      </p>
 
-</div>
+    </div>
 
-<script>
-function checkAnswers(){
+    <form id="quizForm">
 
-let score = 0;
+      <h2>Multiple Choice Questions</h2>
 
-const answers = {
-q1:"california",
-q2:"carmen",
-q3:"bank",
-q4:"music",
-q5:"dog"
-};
+      <div class="question">
+        <p>1. What is the main topic of the text?</p>
 
-for(let id in answers){
-let user = document.getElementById(id).value.trim().toLowerCase();
+        <label><input type="radio" name="q1" value="a"> A. School subjects</label>
+        <label><input type="radio" name="q1" value="b"> B. Online games</label>
+        <label><input type="radio" name="q1" value="c"> C. Social media</label>
+        <label><input type="radio" name="q1" value="d"> D. Family activities</label>
+      </div>
 
-if(user === answers[id]){
-score++;
-}
-}
+      <div class="question">
+        <p>2. Which social media platform is mentioned in the text?</p>
 
-document.getElementById("result").innerHTML =
-"You got " + score + " out of 5 correct!";
-}
-</script>
+        <label><input type="radio" name="q2" value="a"> A. Netflix</label>
+        <label><input type="radio" name="q2" value="b"> B. TikTok</label>
+        <label><input type="radio" name="q2" value="c"> C. Telegram</label>
+        <label><input type="radio" name="q2" value="d"> D. Zoom</label>
+      </div>
+
+      <div class="question">
+        <p>3. Why do students use social media?</p>
+
+        <label><input type="radio" name="q3" value="a"> A. To communicate and get information</label>
+        <label><input type="radio" name="q3" value="b"> B. To avoid studying</label>
+        <label><input type="radio" name="q3" value="c"> C. To sleep all day</label>
+        <label><input type="radio" name="q3" value="d"> D. To travel abroad</label>
+      </div>
+
+      <div class="question">
+        <p>4. What is one advantage of social media for students?</p>
+
+        <label><input type="radio" name="q4" value="a"> A. It makes students lazy</label>
+        <label><input type="radio" name="q4" value="b"> B. It helps students communicate easily</label>
+        <label><input type="radio" name="q4" value="c"> C. It stops online learning</label>
+        <label><input type="radio" name="q4" value="d"> D. It reduces information</label>
+      </div>
+
+      <div class="question">
+        <p>5. What kind of educational content do students often watch?</p>
+
+        <label><input type="radio" name="q5" value="a"> A. Sports videos</label>
+        <label><input type="radio" name="q5" value="b"> B. Music concerts</label>
+        <label><input type="radio" name="q5" value="c"> C. Learning videos</label>
+        <label><input type="radio" name="q5" value="d"> D. Movie trailers</label>
+      </div>
+
+      <div class="question">
+        <p>6. What is one negative effect of social media?</p>
+
+        <label><input type="radio" name="q6" value="a"> A. Better concentration</label>
+        <label><input type="radio" name="q6" value="b"> B. More exercise</label>
+        <label><input type="radio" name="q6" value="c"> C. Cyberbullying</label>
+        <label><input type="radio" name="q6" value="d"> D. Better sleep</label>
+      </div>
+
+      <div class="question">
+        <p>7. Why do some teenagers sleep late?</p>
+
+        <label><input type="radio" name="q7" value="a"> A. Because they study every night</label>
+        <label><input type="radio" name="q7" value="b"> B. Because they play sports</label>
+        <label><input type="radio" name="q7" value="c"> C. Because they use their phones at night</label>
+        <label><input type="radio" name="q7" value="d"> D. Because they help their parents</label>
+      </div>
+
+      <div class="question">
+        <p>8. What should students do to use social media wisely?</p>
+
+        <label><input type="radio" name="q8" value="a"> A. Use phones all day</label>
+        <label><input type="radio" name="q8" value="b"> B. Ignore homework</label>
+        <label><input type="radio" name="q8" value="c"> C. Manage their time properly</label>
+        <label><input type="radio" name="q8" value="d"> D. Stop communicating</label>
+      </div>
+
+      <div class="question">
+        <p>9. What does the word “balance” in paragraph 4 mean?</p>
+
+        <label><input type="radio" name="q9" value="a"> A. Divide properly</label>
+        <label><input type="radio" name="q9" value="b"> B. Forget completely</label>
+        <label><input type="radio" name="q9" value="c"> C. Remove totally</label>
+        <label><input type="radio" name="q9" value="d"> D. Hide carefully</label>
+      </div>
+
+      <div class="question">
+        <p>10. What can we conclude from the text?</p>
+
+        <label><input type="radio" name="q10" value="a"> A. Social media is always harmful</label>
+        <label><input type="radio" name="q10" value="b"> B. Students should never use social media</label>
+        <label><input type="radio" name="q10" value="c"> C. Social media can be useful if used responsibly</label>
+        <label><input type="radio" name="q10" value="d"> D. Teenagers do not need social media</label>
+      </div>
+
+      <h2>True or False</h2>
+
+      <div class="question">
+        <p>1. Teenagers use social media every day.</p>
+
+        <label><input type="radio" name="tf1" value="T"> True</label>
+        <label><input type="radio" name="tf1" value="F"> False</label>
+      </div>
+
+      <div class="question">
+        <p>2. Students use social media to communicate with teachers and classmates.</p>
+
+        <label><input type="radio" name="tf2" value="T"> True</label>
+        <label><input type="radio" name="tf2" value="F"> False</label>
+      </div>
+
+      <div class="question">
+        <p>3. Social media cannot help students study.</p>
+
+        <label><input type="radio" name="tf3" value="T"> True</label>
+        <label><input type="radio" name="tf3" value="F"> False</label>
+      </div>
+
+      <div class="question">
+        <p>4. Many students watch learning videos on YouTube.</p>
+
+        <label><input type="radio" name="tf4" value="T"> True</label>
+        <label><input type="radio" name="tf4" value="F"> False</label>
+      </div>
+
+      <div class="question">
+        <p>5. Social media only gives positive effects.</p>
+
+        <label><input type="radio" name="tf5" value="T"> True</label>
+        <label><input type="radio" name="tf5" value="F"> False</label>
+      </div>
+
+      <button type="button" onclick="checkAnswers()">
+        Submit Answers
+      </button>
+
+    </form>
+
+    <div id="result" class="result"></div>
+
+    <div class="answer-key">
+
+      <h3>Multiple Choice Answer Key</h3>
+
+      <ol>
+        <li>C. Social media</li>
+        <li>B. TikTok</li>
+        <li>A. To communicate and get information</li>
+        <li>B. It helps students communicate easily</li>
+        <li>C. Learning videos</li>
+        <li>C. Cyberbullying</li>
+        <li>C. Because they use their phones at night</li>
+        <li>C. Manage their time properly</li>
+        <li>A. Divide properly</li>
+        <li>C. Social media can be useful if used responsibly</li>
+      </ol>
+
+      <h3>True or False Answer Key</h3>
+
+      <ol>
+        <li>True (T)</li>
+        <li>True (T)</li>
+        <li>False (F)</li>
+        <li>True (T)</li>
+        <li>False (F)</li>
+      </ol>
+
+    </div>
+
+  </div>
+
+  <script>
+
+    function checkAnswers(){
+
+      const answers = {
+
+        q1:"c",
+        q2:"b",
+        q3:"a",
+        q4:"b",
+        q5:"c",
+        q6:"c",
+        q7:"c",
+        q8:"c",
+        q9:"a",
+        q10:"c",
+
+        tf1:"T",
+        tf2:"T",
+        tf3:"F",
+        tf4:"T",
+        tf5:"F"
+
+      };
+
+      let score = 0;
+      let total = 15;
+
+      for(let key in answers){
+
+        const options = document.getElementsByName(key);
+
+        for(let option of options){
+
+          option.parentElement.style.color = "#333";
+
+          if(option.checked){
+
+            if(option.value === answers[key]){
+
+              score++;
+              option.parentElement.style.color = "green";
+
+            } else {
+
+              option.parentElement.style.color = "red";
+
+            }
+
+          }
+
+        }
+
+      }
+
+      const result = document.getElementById("result");
+
+      result.innerHTML = `Your Score: ${score} / ${total}`;
+
+      if(score >= 12){
+
+        result.className = "result correct";
+
+      } else {
+
+        result.className = "result wrong";
+
+      }
+
+    }
+
+  </script>
 
 </body>
 </html>
